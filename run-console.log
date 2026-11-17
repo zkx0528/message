@@ -1,0 +1,203 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-11-13T11:17:39.964+08:00  INFO 34444 --- [Message] [           main] com.neuedu.message.MessageApplication    : Starting MessageApplication using Java 17.0.20.1 with PID 34444 (D:\edg\demo\message\target\classes started by 赵柯行 in D:\edg\demo\message)
+2026-11-13T11:17:39.966+08:00 DEBUG 34444 --- [Message] [           main] com.neuedu.message.MessageApplication    : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-11-13T11:17:39.966+08:00  INFO 34444 --- [Message] [           main] com.neuedu.message.MessageApplication    : The following 1 profile is active: "mysql"
+2026-11-13T11:17:40.611+08:00  INFO 34444 --- [Message] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-13T11:17:40.613+08:00  INFO 34444 --- [Message] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-13T11:17:40.636+08:00  INFO 34444 --- [Message] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-11-13T11:17:41.085+08:00  INFO 34444 --- [Message] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-11-13T11:17:41.091+08:00  INFO 34444 --- [Message] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-13T11:17:41.093+08:00  INFO 34444 --- [Message] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-11-13T11:17:41.161+08:00  INFO 34444 --- [Message] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-11-13T11:17:41.162+08:00  INFO 34444 --- [Message] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1161 ms
+2026-11-13T11:17:41.206+08:00  INFO 34444 --- [Message] [           main] c.n.message.config.MybatisPlusConfig     : 创建配置类：MybatisPlusConfig
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:4 workerId:31
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.5 
+2026-11-13T11:17:41.386+08:00  INFO 34444 --- [Message] [           main] c.neuedu.message.config.PasswordConfig   : 创建了：PasswordConfig配置类
+2026-11-13T11:17:41.390+08:00 DEBUG 34444 --- [Message] [           main] c.n.m.config.ValidationConfiguration     : 创建配置类：ValodationConfiguration
+2026-11-13T11:17:42.435+08:00  INFO 34444 --- [Message] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-11-13T11:17:42.441+08:00  INFO 34444 --- [Message] [           main] com.neuedu.message.MessageApplication    : Started MessageApplication in 2.736 seconds (process running for 3.047)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d9d8e46] was not registered for synchronization because synchronization is not active
+2026-11-13T11:17:42.463+08:00  INFO 34444 --- [Message] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-13T11:17:42.565+08:00  INFO 34444 --- [Message] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@467a2584
+2026-11-13T11:17:42.566+08:00  INFO 34444 --- [Message] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+JDBC Connection [HikariProxyConnection@15481156 wrapping com.mysql.cj.jdbc.ConnectionImpl@467a2584] will not be managed by Spring
+==>  Preparing: SELECT COUNT( * ) AS total FROM admin
+==> Parameters: 
+<==    Columns: total
+<==        Row: 1
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5d9d8e46]
+2026-11-13T11:17:58.721+08:00  INFO 34444 --- [Message] [nio-8080-exec-9] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-13T11:17:58.721+08:00  INFO 34444 --- [Message] [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-13T11:17:58.722+08:00  INFO 34444 --- [Message] [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-13T11:17:59.026+08:00  INFO 34444 --- [Message] [nio-8080-exec-3] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:17:59.026+08:00  INFO 34444 --- [Message] [nio-8080-exec-2] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:17:59.026+08:00  INFO 34444 --- [Message] [nio-8080-exec-4] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:17:59.026+08:00  INFO 34444 --- [Message] [nio-8080-exec-9] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:17:59.027+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-3] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+2026-11-13T11:17:59.027+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-2] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+2026-11-13T11:17:59.028+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-4] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+2026-11-13T11:17:59.028+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-9] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+Creating a new SqlSession
+Creating a new SqlSession
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7072c0c7] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d83f7aa] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@17d4bbc6] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d760472] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1056420470 wrapping com.mysql.cj.jdbc.ConnectionImpl@467a2584] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0
+==> Parameters: 
+JDBC Connection [HikariProxyConnection@576531265 wrapping com.mysql.cj.jdbc.ConnectionImpl@43517767] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@2126684928 wrapping com.mysql.cj.jdbc.ConnectionImpl@5ef4e6b7] will not be managed by Spring
+JDBC Connection [HikariProxyConnection@1907701006 wrapping com.mysql.cj.jdbc.ConnectionImpl@3d59f0cc] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0 AND (status = ?)
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0 AND (status = ?)
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0 AND (status = ?)
+<==    Columns: total
+<==        Row: 11
+<==      Total: 1
+==> Parameters: 0(Integer)
+==> Parameters: 1(Integer)
+==> Parameters: 2(Integer)
+<==    Columns: total
+<==    Columns: total
+<==        Row: 3
+<==    Columns: total
+<==      Total: 1
+<==        Row: 1
+<==        Row: 7
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 AND (status = ?) ORDER BY create_time DESC LIMIT ?
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 ORDER BY create_time DESC LIMIT ?
+<==      Total: 1
+==> Parameters: 0(Integer), 100(Long)
+<==      Total: 1
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 AND (status = ?) ORDER BY create_time DESC LIMIT ?
+==> Parameters: 100(Long)
+==> Parameters: 2(Integer), 100(Long)
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 AND (status = ?) ORDER BY create_time DESC LIMIT ?
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+==> Parameters: 1(Integer), 100(Long)
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==        Row: 33, 张三, null, 测试留言-验证白名单, 0, null, null, 2026-11-10 16:00:55, 0
+<==        Row: 9, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-10 16:01:09, 2026-11-09 16:03:07, 0
+<==        Row: 33, 张三, null, 测试留言-验证白名单, 0, null, null, 2026-11-10 16:00:55, 0
+<==        Row: 7, 张三, zhangsan@example.com, 这是一个测试留言。, 2, ds, 2026-11-13 11:07:37, 2026-11-06 10:45:05, 0
+<==        Row: 32, zhangsna, zhangsan@example.com, 这是一个留言内容, 0, null, null, 2026-11-10 15:49:10, 0
+<==        Row: 6, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, null, 2026-11-06 10:44:52, 0
+<==      Total: 1
+<==        Row: 32, zhangsna, zhangsan@example.com, 这是一个留言内容, 0, null, null, 2026-11-10 15:49:10, 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@17d4bbc6]
+<==        Row: 8, 张三, zhangsan@example.com, 这是一个测试留言。, 0, null, null, 2026-11-09 16:03:07, 0
+<==        Row: 5, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-11 18:05:07, 2026-11-06 10:44:38, 0
+<==        Row: 8, 张三, zhangsan@example.com, 这是一个测试留言。, 0, null, null, 2026-11-09 16:03:07, 0
+<==      Total: 3
+<==        Row: 4, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-13 11:07:33, 2026-11-06 09:28:41, 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7072c0c7]
+<==        Row: 3, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:28:27, 0
+<==        Row: 9, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-10 16:01:09, 2026-11-09 16:03:07, 0
+<==        Row: 2, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:55, 0
+<==        Row: 7, 张三, zhangsan@example.com, 这是一个测试留言。, 2, ds, 2026-11-13 11:07:37, 2026-11-06 10:45:05, 0
+<==        Row: 1, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:23, 0
+<==        Row: 6, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, null, 2026-11-06 10:44:52, 0
+<==      Total: 7
+<==        Row: 5, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-11 18:05:07, 2026-11-06 10:44:38, 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3d760472]
+<==        Row: 4, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-13 11:07:33, 2026-11-06 09:28:41, 0
+<==        Row: 3, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:28:27, 0
+<==        Row: 2, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:55, 0
+<==        Row: 1, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:23, 0
+<==      Total: 11
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d83f7aa]
+2026-11-13T11:18:07.327+08:00  INFO 34444 --- [Message] [nio-8080-exec-6] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:18:07.328+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-6] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@336c4973] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@550898189 wrapping com.mysql.cj.jdbc.ConnectionImpl@467a2584] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0
+==> Parameters: 
+<==    Columns: total
+<==        Row: 11
+<==      Total: 1
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 ORDER BY create_time DESC LIMIT ?
+==> Parameters: 10(Long)
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==        Row: 33, 张三, null, 测试留言-验证白名单, 0, null, null, 2026-11-10 16:00:55, 0
+<==        Row: 32, zhangsna, zhangsan@example.com, 这是一个留言内容, 0, null, null, 2026-11-10 15:49:10, 0
+<==        Row: 8, 张三, zhangsan@example.com, 这是一个测试留言。, 0, null, null, 2026-11-09 16:03:07, 0
+<==        Row: 9, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-10 16:01:09, 2026-11-09 16:03:07, 0
+<==        Row: 7, 张三, zhangsan@example.com, 这是一个测试留言。, 2, ds, 2026-11-13 11:07:37, 2026-11-06 10:45:05, 0
+<==        Row: 6, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, null, 2026-11-06 10:44:52, 0
+<==        Row: 5, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-11 18:05:07, 2026-11-06 10:44:38, 0
+<==        Row: 4, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-13 11:07:33, 2026-11-06 09:28:41, 0
+<==        Row: 3, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:28:27, 0
+<==        Row: 2, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:55, 0
+<==      Total: 10
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@336c4973]
+2026-11-13T11:20:51.823+08:00  INFO 34444 --- [Message] [nio-8080-exec-7] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:20:51.824+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-7] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1da968] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2068514294 wrapping com.mysql.cj.jdbc.ConnectionImpl@467a2584] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0
+==> Parameters: 
+<==    Columns: total
+<==        Row: 11
+<==      Total: 1
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 ORDER BY create_time DESC LIMIT ?
+==> Parameters: 10(Long)
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==        Row: 33, 张三, null, 测试留言-验证白名单, 0, null, null, 2026-11-10 16:00:55, 0
+<==        Row: 32, zhangsna, zhangsan@example.com, 这是一个留言内容, 0, null, null, 2026-11-10 15:49:10, 0
+<==        Row: 8, 张三, zhangsan@example.com, 这是一个测试留言。, 0, null, null, 2026-11-09 16:03:07, 0
+<==        Row: 9, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-10 16:01:09, 2026-11-09 16:03:07, 0
+<==        Row: 7, 张三, zhangsan@example.com, 这是一个测试留言。, 2, ds, 2026-11-13 11:07:37, 2026-11-06 10:45:05, 0
+<==        Row: 6, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, null, 2026-11-06 10:44:52, 0
+<==        Row: 5, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-11 18:05:07, 2026-11-06 10:44:38, 0
+<==        Row: 4, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-13 11:07:33, 2026-11-06 09:28:41, 0
+<==        Row: 3, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:28:27, 0
+<==        Row: 2, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:55, 0
+<==      Total: 10
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1da968]
+2026-11-13T11:20:52.004+08:00  INFO 34444 --- [Message] [nio-8080-exec-8] c.n.m.service.TokenBlackListService      : 已存在，exists = false
+2026-11-13T11:20:52.005+08:00 DEBUG 34444 --- [Message] [nio-8080-exec-8] c.n.m.interceptor.TokenInterceptor       : JWT校验通过，adminId=1
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@f2037c4] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1248975110 wrapping com.mysql.cj.jdbc.ConnectionImpl@467a2584] will not be managed by Spring
+==>  Preparing: SELECT COUNT(*) AS total FROM message WHERE deleted = 0
+==> Parameters: 
+<==    Columns: total
+<==        Row: 11
+<==      Total: 1
+==>  Preparing: SELECT id,nickname,email,content,status,reject_reason,audit_time,create_time,deleted FROM message WHERE deleted=0 ORDER BY create_time DESC LIMIT ?
+==> Parameters: 10(Long)
+<==    Columns: id, nickname, email, content, status, reject_reason, audit_time, create_time, deleted
+<==        Row: 33, 张三, null, 测试留言-验证白名单, 0, null, null, 2026-11-10 16:00:55, 0
+<==        Row: 32, zhangsna, zhangsan@example.com, 这是一个留言内容, 0, null, null, 2026-11-10 15:49:10, 0
+<==        Row: 8, 张三, zhangsan@example.com, 这是一个测试留言。, 0, null, null, 2026-11-09 16:03:07, 0
+<==        Row: 9, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-10 16:01:09, 2026-11-09 16:03:07, 0
+<==        Row: 7, 张三, zhangsan@example.com, 这是一个测试留言。, 2, ds, 2026-11-13 11:07:37, 2026-11-06 10:45:05, 0
+<==        Row: 6, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, null, 2026-11-06 10:44:52, 0
+<==        Row: 5, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-11 18:05:07, 2026-11-06 10:44:38, 0
+<==        Row: 4, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-13 11:07:33, 2026-11-06 09:28:41, 0
+<==        Row: 3, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:28:27, 0
+<==        Row: 2, 张三, zhangsan@example.com, 这是一个测试留言。, 1, null, 2026-11-06 10:39:47, 2026-11-06 09:25:55, 0
+<==      Total: 10
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@f2037c4]
