@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/msg?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: 2in6vb@.
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+      timeout: 3000ms
+jwt:
+  # 密钥长度必须 >= 32个字符，否则HS256会抛异常
+  secret-key: abcdefghijklmnopqabcdefghijklmnopqabcdefghijklmnopq
+  # token有效期，单位分钟
+  expire-minute: 30
+  # 尽在admin表为空时创建初始管理员，真实密码通过环境变量传入，不要提交到配置文件中
+admin:
+  bootstrap:
+    username: ${ADMIN_BOOTSTRAP_USERNAME:admin}
+    password: ${ADMIN_BOOTSTRAP_PASSWORD:123456}

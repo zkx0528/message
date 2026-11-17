@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: Message
+  profiles:
+    active: mysql
+
+server:
+  port: 8080
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/*.xml
+  type-aliases-package: com.neuedu.message.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    db-config:
+      id-type: auto
+
+logging:
+  level:
+    com.neuedu.message: trace
+# 开启knife4j增强模式
+knife4j:
+    enabled: true
