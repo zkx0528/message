@@ -22,3 +22,19 @@ logging:
 # 开启knife4j增强模式
 knife4j:
     enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus   # 严禁 "*"：/actuator/env 会泄露密码与 JWT 密钥
+  endpoint:
+    health:
+      show-details: never                 # 探针只回 status；排错时临时改 always
+      probes:
+        enabled: true                     # 提供 /liveness 与 /readiness
+  health:
+    redis:
+      enabled: true                       # Redis 不可用 → DOWN
+    db:
+      enabled: true                       # MySQL 不可用 → DOWN

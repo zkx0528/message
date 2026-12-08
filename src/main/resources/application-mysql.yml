@@ -27,7 +27,7 @@ spring:
     # 默认值供本机 IDEA 直连；容器里由 SPRING_DATASOURCE_URL 覆盖为 jdbc:mysql://msg-mysql:3306/msg
     url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/msg?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false}
     username: ${SPRING_DATASOURCE_USERNAME:root}
-    password: ${SPRING_DATASOURCE_PASSWORD:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:2in6vb@.}
   data:
     redis:
       host: ${SPRING_DATA_REDIS_HOST:localhost}     # 容器里覆盖为 msg-redis（容器名）

@@ -1,0 +1,31 @@
+# ============================================================================
+# 开发覆盖文件：compose 默认自动与 docker-compose.yml 合并
+# ★一旦显式使用 -f，本文件不再生效 —— 生产因此不会被放宽端口
+# 原则：把"方便调试但生产危险"的配置全放这里
+# ============================================================================
+services:
+  message-app:
+    ports:
+      - "8080:8080"           # 本机直连后端，方便看 http://localhost:8080/doc.html
+      - "5005:5005"           # JDWP：IDEA → Run → Edit Configurations → Remote JVM Debug → 5005
+    environment:
+      # 打开远程调试（suspend=n 不等调试器连上就启动；生产严禁）
+      # ★必须覆盖 JAVA_OPTS 本身，不能只写 APP_JAVA_OPTS：基座里的 ${APP_JAVA_OPTS:-}
+      #   是"解析阶段"从 shell/.env 插值的，override 里设的 APP_JAVA_OPTS 只是容器内环境变量，
+      #   参与不了插值 → JAVA_OPTS 仍是空串，5005 根本不会监听（IDEA 连不上的经典假故障）
+      JAVA_OPTS: "-XX:MaxRAMPercentage=75.0 -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
+      # 外置配置目录：改配置不用重新 build 镜像（Day3 的配置外置思路）
+      SPRING_CONFIG_ADDITIONAL_LOCATION: "file:/config/"
+      # 环境变量优先级高于所有配置文件，用来压掉 SQL 刷屏
+      SPRING_LOGGING_LEVEL_COM_NEUEDU_MESSAGE_MESSAGE: debug
+    volumes:
+      - ./docker/conf:/config:ro      # 只挂配置文件（小、只读），性能无碍
+
+  mysql:
+    ports:
+      # 只绑 127.0.0.1：IDEA 的 Database 工具能连，局域网连不进
+      - "127.0.0.1:3307:3306"
+
+  redis:
+    ports:
+      - "127.0.0.1:6379:6379"   # 方便 redis-cli / RedisInsight 排查限流与黑名单 key

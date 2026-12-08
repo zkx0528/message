@@ -1,0 +1,20 @@
+# ★Shell 脚本必须 LF：否则 Linux 上 ./deploy.sh 报 "bad interpreter: /usr/bin/env bash\r"
+*.sh   text eol=lf
+
+# Dockerfile / compose / yml 用 LF，BuildKit 解析更稳
+Dockerfile            text eol=lf
+docker-compose*.yml   text eol=lf
+*.yml                 text eol=lf
+*.yaml                text eol=lf
+
+# Windows 侧脚本明确 CRLF，方便 PowerShell 5.1 直接执行
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+
+# SQL 用 LF：容器内 mysql 客户端按行读取，CRLF 残留 \r 会造成语法报错
+*.sql  text eol=lf
+
+# 二进制不做转换
+*.jar  binary
+*.png  binary
+*.ico  binary

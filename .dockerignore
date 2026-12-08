@@ -1,9 +1,40 @@
+# ============================================================================
+# 构建上下文排除清单：不排除则 target/(几百MB) + .git/(全历史) 白传一次且缓存频繁失效
+# ============================================================================
 .git
-.github
+.gitignore
+.gitattributes
 .idea
-.vscode
-target
 *.iml
-*.log
+*.ipr
+*.iws
+.vscode
+.github
+
+# 本地构建产物：容器内会自己编译，宿主机 target 不必上传
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ★密钥：绝对禁止进入任何镜像层！
+#   写进 ENV/COPY 后 docker history / inspect 可翻出明文，删层也删不掉旧层里的明文
 .env
 .env.*
+!.env.example
+*.pem
+*.key
+certs/
+
+# 部署与备份产物（镜像用不到，compose 在宿主机读取）
+backup/
+*.tar
+*.sql.gz
+deploy.sh
+build.ps1
+docker/
+
+# 文档 / 日志 / 临时
+HELP.md
+*.md
+logs/
+*.log
+tmp/

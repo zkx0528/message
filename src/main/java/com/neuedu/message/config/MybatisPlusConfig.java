@@ -8,19 +8,28 @@ import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 /**
- * MybatisPlus配置类
+ * MyBatis-Plus 配置类。
+ *
+ * <p>注册分页拦截器：配置后才能在 Mapper 中使用 {@code Page} 分页查询，
+ * 并自动生成 {@code LIMIT} 分页 SQL。
  */
 @Slf4j
 @Configuration
 public class MybatisPlusConfig {
+
     public MybatisPlusConfig() {
         log.info("创建配置类：MybatisPlusConfig");
     }
 
+    /**
+     * 构建 MyBatis-Plus 拦截器链，加入 MySQL 分页内置拦截器。
+     *
+     * @return 配置好分页插件的拦截器
+     */
     @Bean
     public MybatisPlusInterceptor mybatisPlusInterceptor() {
         MybatisPlusInterceptor interceptor = new MybatisPlusInterceptor();
-        // 添加分页内置了拦截器 指定数据库类型MySQL
+        // 添加分页内置拦截器，指定数据库类型为 MySQL
         interceptor.addInnerInterceptor(new PaginationInnerInterceptor(DbType.MYSQL));
         return interceptor;
     }
